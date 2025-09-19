@@ -1,0 +1,11 @@
+#AI Generated
+#This code makes sure that when we push to Github
+#1. node_modules won't be uploaded
+#2. .env file won't be uploaded since it contains the password for my server
+#3. Log files won't be uploaded
+#4. MacSystem files won't be uploaded
+
+node_modules/
+.env
+*.log
+.DS_Store
